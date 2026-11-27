@@ -234,6 +234,20 @@ Kreisais un labais profils apzīmē attiecīgo rekonstruētās personas sejas pu
 
 Faila nosaukuma sākums apzīmē rekonstrukcijas ievadi, bet beigas - modeļa skatpunktu, piemēram, profile_view_front.png ir no profila fotoattēla iegūtā modeļa pretskats.
 
+### No pretskata fotoattēla iegūtais modelis
+
+![Pretskats](images/frontal_view_front.png)
+![Kreisais profils](images/frontal_view_left.png)
+![Labais profils](images/frontal_view_right.png)
+![Trīs ceturtdaļu skats](images/frontal_view_3quarter.png)
+
+### No profila fotoattēla iegūtais modelis
+
+![Pretskats](images/profile_view_front.png)
+![Kreisais profils](images/profile_view_left.png)
+![Labais profils](images/profile_view_right.png)
+![Trīs ceturtdaļu skats](images/profile_view_3quarter.png)
+
 ## Rezultātu analīze
 
 Abu ievades attēlu rekonstrukcijās vizuāli šķiet saglabāts sejas platums, deguna kopējā forma, žokļa līnija un zods, redzamas arī krokas pie deguna un vaigiem. Būtiskas deformācijas netika novērotas, taču deguna formai ir nelielas atšķirības. No pretskata iegūtajā modelī acu lielums šķiet labāk saglabāts nekā no profila iegūtajā modelī. Pelēkajā skatītājā redzamais ēnojums ir atkarīgs arī no renderētāja apgaismojuma, tāpēc to nevar uzskatīt par pierādījumu oriģinālā attēla tekstūras saglabāšanai.

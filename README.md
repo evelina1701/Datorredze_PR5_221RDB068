@@ -32,7 +32,7 @@ Darbs tika veikts Google Colab Linux vidē ar izpildlaika versiju **2025.10**, u
 
 - Datorredze_PR5_221RDB068.ipynb - vides sagatavošana, saderības labojumi, ārējo resursu iegūšana, ievades sagatavošana, abu rekonstrukciju palaišana un vizualizācija.
 - .gitignore - noteikumi modeļu, personīgo ievažu, ģenerēto 3D failu un pagaidu failu izslēgšanai.
-- images/ - paredzētā mape sešiem atlasītajiem rezultātu attēliem, to pievienošana aprakstīta rezultātu sadaļā.
+- images/ - paredzētā mape astoņiem atlasītajiem rezultātu attēliem, to pievienošana aprakstīta rezultātu sadaļā.
 
 DECA kods tiek iegūts no sākotnējā repozitorija izpildes laikā. Šajā projektā tiek glabāta darba piezīmju grāmata un dokumentēti nepieciešamie labojumi, nepārpublicējot visu DECA repozitoriju. DECA izmanto savu licenci (https://github.com/yfeng95/DECA/blob/a11554ae2a2b0f3998cf1fa94dd4db03babb34a2/LICENSE), kas jāievēro, lietojot sākotnējo projektu.
 
